@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dirgha, Be My Valentine 💖</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-gradient"></div>
+    <div id="floating-hearts"></div>
+    <div id="sparkles"></div>
+
+    <main class="app">
+      <section id="intro-screen" class="screen active">
+        <h1>Hey Dirgha 💖</h1>
+        <h2>My Sleeping Queen 😴👑 <span class="moon">🌙</span></h2>
+        <p>
+          Even while sleeping most of the time,<br />
+          you somehow stay awake in my thoughts.
+        </p>
+        <button id="continue-btn" class="btn btn-primary">Tap to Continue 💕</button>
+      </section>
+
+      <section id="question-screen" class="screen">
+        <h2 class="pulse">Dirgha…</h2>
+        <h1 class="pulse">Can you be my Valentine? 💘</h1>
+        <div class="button-row">
+          <button id="yes-btn" class="btn btn-yes">YES 💖</button>
+          <button id="no-btn" class="btn btn-no">No 🙃</button>
+        </div>
+      </section>
+
+      <section id="promise-screen" class="screen">
+        <div class="heart-card">
+          <h2>Promise Day 💍💖</h2>
+          <p>This is my promise to you, Dirgha.</p>
+          <p>
+            I won’t change you.<br />
+            You can share anything with me — I will never judge you.<br />
+            Just don’t hide things from me, because it makes me sad<br />
+            and my whole day gets ruined.
+          </p>
+          <p class="soft">From someone who cares about you… a lot 💕</p>
+          <h3>Happy Promise Day, my Sleeping Queen 😴👑💖</h3>
+        </div>
+        <button id="restart-btn" class="btn btn-secondary">Replay from Start ↺</button>
+      </section>
+
+      <section id="no-screen" class="screen">
+        <div class="no-card">
+          <img id="no-image" src="https://images.unsplash.com/photo-1516589091380-5d8e87df6999?auto=format&fit=crop&w=900&q=80" alt="Cute memory placeholder" />
+          <p id="no-text"></p>
+          <div class="button-row">
+            <button id="yes-btn-no-screen" class="btn btn-yes">YES 💖</button>
+            <button id="no-next-btn" class="btn btn-no">No 🙃</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="heart-burst" class="heart-burst"></div>
+    <div id="heart-rain" class="heart-rain"></div>
+
+    <button id="music-toggle" class="music-toggle" aria-label="Toggle music">🔇</button>
+
+    <audio id="bg-music" loop>
+      <source src="https://cdn.pixabay.com/download/audio/2023/09/17/audio_96e6f154de.mp3?filename=love-story-171889.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
